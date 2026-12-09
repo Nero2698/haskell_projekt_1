@@ -1,0 +1,6 @@
+cradle:
+  direct:
+    arguments:
+      - -isrc
+      - -Wall
+      - app/Main.hs

@@ -1,0 +1,6 @@
+analyze 313
+list take 5 primes palindrome 10 mod 4 1 AND
+count upto 100 nat period> 10 5 recip>= 3 AND
+list take 5 primes AND
+maxperiod 10 10
+maxperiod 2 10
